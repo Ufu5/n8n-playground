@@ -1,4 +1,4 @@
-# n8n AI Automation Learning Hub
+# n8n Automation learning hub
 
 A hands-on workspace for building, testing and documenting AI workflows and agents using n8n
 
